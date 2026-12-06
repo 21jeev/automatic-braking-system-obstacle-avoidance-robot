@@ -57,7 +57,9 @@ More diagrams are in the `images` folder: block diagram, flowcharts, sensor timi
 - Turns are timed, so they change a little with battery charge and floor grip.
 
 ## Project report
-[📄 Click here to view the full project report](./Automatic_Braking_System_Mini_Project_Report_Final.pdf)
+## Project Report
+
+[📄 View / Download Project Report](./Automatic_Braking_System_Mini_Project_Report_Final.pdf)
 
 ## Team
 - Yuvaraj B.R (O-57)
