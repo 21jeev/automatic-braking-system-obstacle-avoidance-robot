@@ -68,4 +68,6 @@ More diagrams are in the `images` folder: block diagram, flowcharts, sensor timi
 Guide: Prof. Ashutosh Srivastav, Assistant Professor, Department of ECE, CMRIT
 
 ## Demo
-Video link: https://drive.google.com/file/d/12x55xSRzg_T2MQ0qEimY5-fbPDIOYif3/view?usp=sharing
+V## Project Demonstration
+
+[▶ Watch the ABS Robot Demo Video] https://drive.google.com/file/d/12x55xSRzg_T2MQ0qEimY5-fbPDIOYif3/view?usp=sharing
