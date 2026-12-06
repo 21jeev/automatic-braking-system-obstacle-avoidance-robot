@@ -3,7 +3,7 @@
 A four-wheel-drive Arduino robot that slows down, brakes automatically, scans left and right with a servo,
 and turns toward the side with more free space. Mini project, Department of ECE, CMR Institute of Technology, Bengaluru.
 
-![Prototype](images/prototype.jpg)
+![Prototype](./prototype.jpg)
 
 ## Features
 - Two-stage braking: slows down at 50 cm and brakes at 30 cm
@@ -33,7 +33,7 @@ and turns toward the side with more free space. Mini project, Department of ECE,
 | Motors | M1 front-left, M2 rear-left, M3 rear-right, M4 front-right |
 | Battery | EXT_PWR terminal of the shield |
 
-![Circuit diagram](images/circuit_diagram.png)
+![Circuit diagram](./circuit_diagram.png)
 
 ## How it works
 1. Measure the distance ahead (median of the last three readings).
@@ -57,7 +57,7 @@ More diagrams are in the `images` folder: block diagram, flowcharts, sensor timi
 - Turns are timed, so they change a little with battery charge and floor grip.
 
 ## Project report
-The full report is in `docs/Automatic_Braking_System_Mini_Project_Report_Final.pdf`.
+[📄 Click here to view the full project report](./Automatic_Braking_System_Mini_Project_Report_Final.pdf)
 
 ## Team
 - Yuvaraj B.R (O-57)
